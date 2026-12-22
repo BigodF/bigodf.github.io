@@ -32,3 +32,6 @@ blog_source/
 # blog_source/.obsidian
 *.lake
 code/tmp
+
+# tmp
+content/posts/LLM/draft_model
